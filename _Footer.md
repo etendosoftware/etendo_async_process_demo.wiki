@@ -1,1 +1,1 @@
-Etendo 2023
+(C) Etendo
