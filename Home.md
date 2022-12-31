@@ -1,4 +1,5 @@
-# Demo
+> This repo is a work in progress. Contact with info@etendo.software to get the final version.
+
 
 ## Overview
 
@@ -7,13 +8,14 @@ Overall, the use of async processes in Etendo can help improve the efficiency an
 
 ## Steps
 
-1. [Requirements](requirements.md)
-1. [Start needed architecture](architecture.md)
-   1. [Postgres](architecture.md#postgres)
-   2. [Kafka](architecture.md#kafka)
-2. [Install Etendo](install-etendo.md)
-3. [Create needed services](services.md)
-    1. [Data receive service](services/datareceive.md)
-    2. [Job: Create Sales order](services/job-create-sales-order.md)
-       1. [Create Sales Order](services/job-create-sales-order.md)
-       2. [Alert with Result](services/job-alert-with-result.md)
+1. [Requirements](01.-Requirements)
+1. [Start needed architecture](02.-Architecture)
+   1. [Postgres](Architecture#postgres)
+   2. [Kafka](Architecture#kafka)
+2. [Install Etendo](03.-Install-Etendo)
+3. [Create needed services](04.-Services)
+    1. [Data receive service](04.1.-Data-receive)
+    2. [Job: Create Sales order](04.2.-Job_create_sales_order)
+       1. [Create Sales Order Action](04.2-Job_create_sales_order#create-sales-order-action)
+       2. [Alert with Result](04.2-Job_create_sales_order#alert-with-result)
+
